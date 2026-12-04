@@ -95,7 +95,7 @@ for x,y,r,b,t in [(5,5,'LLURUU','LLRUU','Insert the missing letter.'),(2,2,'DDLD
  add(t+' Use R, L, U, D in the direction list.','Trace one letter at a time.',[('list',r),'follow'],[('list',b),'follow'],mode='Debug')
 cases=[board(1,6,'RRUULU'),board(1,6,'RUURUL')]
 add('Collect the numbered fruit, then use the recorded trail to retrace every step home on both maps. The outward list changes automatically.','Reverse the trail, then walk the opposite of each arrow.',['follow','reverse','opposite'],['follow'])
-open('levels.js','w').write('const levels = '+json.dumps(levels,indent=2)+';\n')
+open('levels.js','w').write('const levels = '+json.dumps([{k:v for k,v in l.items() if k!='solution'} for l in levels],indent=2)+';\n')
 with open('TeacherGuide.md','w') as out:
  print('# Flurb teacher guide\n\nAsk students to predict, trace, then explain one change. R, L, U and D each move one square. Coordinates start at the upper left. For level 2 the prediction stops one move before the full board route. For level 30 reverse the outward route and invert each move.\n',file=out)
  for l in levels:

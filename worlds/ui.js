@@ -62,7 +62,7 @@ function load(){
  $('answers').replaceChildren()
  for(const a of l.choices.slice().sort(()=>Math.random()-.5)){
   const b=document.createElement('button');b.textContent=a;b.onclick=()=>{
-   if(a!==l.choices[0]){$('result').textContent='Try again. '+l.hint;return}
+   if(a!==l.choices[0]){clear();answered=false;$('result').textContent='Try again. '+l.hint;return}
    answered=true;clear();play()
   };$('answers').append(b)
  }

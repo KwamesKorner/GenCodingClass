@@ -5,7 +5,7 @@ function getRandomInt(max) {
 }
 let gameScore = localStorage.getItem('getFruitScore') ? parseInt(localStorage.getItem('getFruitScore')): 0;
 let startTime = new Date();
-let level = params.get("level");
+let level = params.get("level") || "1";
 let levelText = document.getElementById("level")
 levelText.innerHTML = `Level ${level} Score: ${gameScore}`
 const levelValues = {

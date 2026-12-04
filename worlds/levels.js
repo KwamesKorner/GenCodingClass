@@ -84,8 +84,7 @@ const levels = [
         "route": "RRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
   },
   {
     "id": 2,
@@ -172,8 +171,7 @@ const levels = [
         "route": "RRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></next></block></xml>"
   },
   {
     "id": 3,
@@ -256,8 +254,7 @@ const levels = [
         "route": "RRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></next></block></xml>"
   },
   {
     "id": 4,
@@ -340,8 +337,7 @@ const levels = [
         "route": "RRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_D\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_D\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
   },
   {
     "id": 5,
@@ -428,8 +424,7 @@ const levels = [
         "route": "RRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_D\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_D\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></xml>"
   },
   {
     "id": 6,
@@ -542,8 +537,7 @@ const levels = [
         "route": "RURURU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />"
   },
   {
     "id": 7,
@@ -656,8 +650,7 @@ const levels = [
         "route": "RURURU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 8,
@@ -770,8 +763,7 @@ const levels = [
         "route": "RURURU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">1</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">1</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>"
   },
   {
     "id": 9,
@@ -884,8 +876,7 @@ const levels = [
         "route": "RURURU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></statement></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></statement></block></xml>"
   },
   {
     "id": 10,
@@ -1002,8 +993,7 @@ const levels = [
         "route": "RURURU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\" /></next></block></statement></block></xml>"
   },
   {
     "id": 11,
@@ -1195,8 +1185,7 @@ const levels = [
         "route": "UURR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>"
   },
   {
     "id": 12,
@@ -1385,8 +1374,7 @@ const levels = [
         "route": "UURR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement></block></next></block></next></block></xml>"
   },
   {
     "id": 13,
@@ -1575,8 +1563,7 @@ const levels = [
         "route": "UURR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">red</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />"
   },
   {
     "id": 14,
@@ -2477,8 +2464,7 @@ const levels = [
         "route": "UURR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">small</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">small</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">small</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></next></block></next></block></xml>"
   },
   {
     "id": 15,
@@ -3440,8 +3426,7 @@ const levels = [
         "route": "UURR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_branch\"><field name=\"A\">low</field><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_L\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_branch\"><field name=\"A\">mid</field><statement name=\"B0\"><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></statement><statement name=\"B1\"><block type=\"fw_R\"><next><block type=\"fw_R\" /></next></block></statement></block></statement></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />"
   },
   {
     "id": 16,
@@ -3603,8 +3588,7 @@ const levels = [
         "route": "RRRRRUU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 17,
@@ -3762,8 +3746,7 @@ const levels = [
         "route": "RRRRRUU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">1</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">1</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 18,
@@ -3921,8 +3904,7 @@ const levels = [
         "route": "RRRRRUU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_product\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_sum\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_a\"><field name=\"A\">2</field><next><block type=\"fw_b\"><field name=\"A\">3</field><next><block type=\"fw_product\"><next><block type=\"fw_repeat\"><field name=\"A\">c</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 19,
@@ -4090,8 +4072,7 @@ const levels = [
         "route": "RURRURRRU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_width\"><field name=\"A\">1</field><next><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">width</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_change\"><field name=\"A\">0</field></block></next></block></next></block></statement></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_width\"><field name=\"A\">1</field><next><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">width</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_change\"><field name=\"A\">1</field></block></next></block></next></block></statement></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_width\"><field name=\"A\">1</field><next><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">width</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_change\"><field name=\"A\">0</field></block></next></block></next></block></statement></block></next></block></xml>"
   },
   {
     "id": 20,
@@ -4264,8 +4245,7 @@ const levels = [
         "route": "RRRURRURU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_width\"><field name=\"A\">3</field><next><block type=\"fw_repeat\"><field name=\"A\">3</field><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">width</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\"><next><block type=\"fw_change\"><field name=\"A\">-1</field></block></next></block></next></block></statement></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />"
   },
   {
     "id": 21,
@@ -4452,8 +4432,7 @@ const levels = [
         "route": "RURUURURRRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 22,
@@ -4636,8 +4615,7 @@ const levels = [
         "route": "RURUURURRRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_R\"><next><block type=\"fw_call\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></statement><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_R\"><next><block type=\"fw_call\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_R\"><next><block type=\"fw_call\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 23,
@@ -4820,8 +4798,7 @@ const levels = [
         "route": "RURUURURRRUR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_D\"><next><block type=\"fw_R\" /></next></block></next></block></statement><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_R\"><next><block type=\"fw_call\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_R\" /></next></block></next></block></statement><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_R\"><next><block type=\"fw_call\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_R\"><next><block type=\"fw_D\"><next><block type=\"fw_R\" /></next></block></next></block></statement><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_R\"><next><block type=\"fw_call\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 24,
@@ -4979,8 +4956,7 @@ const levels = [
         "route": "RURRRURRU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">distance</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\" /></next></block></statement><next><block type=\"fw_step\"><field name=\"A\">1</field><next><block type=\"fw_step\"><field name=\"A\">1</field><next><block type=\"fw_step\"><field name=\"A\">2</field></block></next></block></next></block></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">distance</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\" /></next></block></statement><next><block type=\"fw_step\"><field name=\"A\">1</field><next><block type=\"fw_step\"><field name=\"A\">3</field><next><block type=\"fw_step\"><field name=\"A\">2</field></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_repeat\"><field name=\"A\">distance</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><next><block type=\"fw_U\" /></next></block></statement><next><block type=\"fw_step\"><field name=\"A\">1</field><next><block type=\"fw_step\"><field name=\"A\">1</field><next><block type=\"fw_step\"><field name=\"A\">2</field></block></next></block></next></block></next></block></xml>"
   },
   {
     "id": 25,
@@ -5123,8 +5099,7 @@ const levels = [
         "route": "LULUULULLU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_define\"><statement name=\"B0\"><block type=\"fw_L\"><next><block type=\"fw_U\"><next><block type=\"fw_L\" /></next></block></next></block></statement><next><block type=\"fw_call\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_call\"><next><block type=\"fw_L\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />"
   },
   {
     "id": 26,
@@ -5267,8 +5242,7 @@ const levels = [
         "route": "RRUULU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_R\"><next><block type=\"fw_R\"><next><block type=\"fw_U\"><next><block type=\"fw_U\"><next><block type=\"fw_L\"><next><block type=\"fw_U\" /></next></block></next></block></next></block></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\" />"
   },
   {
     "id": 27,
@@ -5364,8 +5338,7 @@ const levels = [
         "route": "R"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_branch\"><field name=\"A\">fruit</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><statement name=\"B1\"><block type=\"fw_L\" /></statement></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_branch\"><field name=\"A\">fruit</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><statement name=\"B1\"><block type=\"fw_L\" /></statement></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_branch\"><field name=\"A\">fruit</field><statement name=\"B0\"><block type=\"fw_R\" /></statement><statement name=\"B1\"><block type=\"fw_L\" /></statement></block></xml>"
   },
   {
     "id": 28,
@@ -5528,8 +5501,7 @@ const levels = [
         "route": "LLURUU"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_list\"><field name=\"A\">LLRUU</field><next><block type=\"fw_follow\" /></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_list\"><field name=\"A\">LLURUU</field><next><block type=\"fw_follow\" /></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_list\"><field name=\"A\">LLRUU</field><next><block type=\"fw_follow\" /></next></block></xml>"
   },
   {
     "id": 29,
@@ -5672,8 +5644,7 @@ const levels = [
         "route": "DDLDRR"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_list\"><field name=\"A\">DDLURR</field><next><block type=\"fw_follow\" /></next></block></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_list\"><field name=\"A\">DDLDRR</field><next><block type=\"fw_follow\" /></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_list\"><field name=\"A\">DDLURR</field><next><block type=\"fw_follow\" /></next></block></xml>"
   },
   {
     "id": 30,
@@ -5947,7 +5918,6 @@ const levels = [
         "route": "RUURUL"
       }
     ],
-    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_follow\" /></xml>",
-    "solution": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_follow\"><next><block type=\"fw_reverse\"><next><block type=\"fw_opposite\" /></next></block></next></block></xml>"
+    "starter": "<xml xmlns=\"https://developers.google.com/blockly/xml\"><block type=\"fw_follow\" /></xml>"
   }
 ];

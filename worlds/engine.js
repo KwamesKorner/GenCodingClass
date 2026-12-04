@@ -14,6 +14,7 @@ function simulate(level,c,program){
  }
  frame()
  function move(d,b){
+  check(--budget>0,'Try a shorter program.')
   check(delta[d],'Use only R, L, U and D.')
   x+=delta[d][0];y+=delta[d][1];moves+=d
   check(x>=0&&y>=0&&x<c.gridWidth&&y<c.gridHeight,'Off the board at '+x+','+y)
@@ -49,7 +50,10 @@ function simulate(level,c,program){
     case 'a':case 'b':case 'width':vars[k]=num(a);break
     case 'change':vars.width=num('width')+num(a);break
     case 'sum':case 'product':vars.c=k==='sum'?num('a')+num('b'):num('a')*num('b');break
-    case 'list':list=a.toUpperCase().replace(/[ ,]/g,'');break
+    case 'list':
+     list=a.toUpperCase().replace(/[ ,]/g,'')
+     check(/^[RLUD]{1,499}$/.test(list),'Enter up to 499 directions using R, L, U and D.')
+     break
     case 'follow':for(const d of list)move(d,b);break
     case 'reverse':list=trail.slice().reverse().join('');break
     case 'opposite':for(const d of list)move(({R:'L',L:'R',U:'D',D:'U'})[d],b);break
