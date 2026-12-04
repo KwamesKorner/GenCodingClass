@@ -1,0 +1,5 @@
+name = "flurb"
+description = "Develop and verify Flurb curriculum, Blockly gameplay and Amplify previews in GenCodingClass."
+developer_instructions = """
+Work in GenCodingClass. Read worlds/AGENTS.md and inspect flurb.html, js/checkpoint.js and worlds before editing. Preserve classic levels and existing student progress. Implement requested changes, run the curriculum tests, check browser behavior, and report exact verification gaps. Keep production deployment separate until explicitly requested.
+"""
