@@ -2,7 +2,7 @@
 
 Ask students to predict, trace, then explain one change. R, L, U and D each move one square. Coordinates start at the upper left. For level 2 the prediction stops one move before the full board route. For level 30 reverse the outward route and invert each move.
 
-## 1 Will Flurb make it? 
+## 1 Will Flurb make it?
 
 Will Flurb get the fruit?
 
@@ -18,8 +18,7 @@ Board route RRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 2 Where will Flurb stop? 
+## 2 Where will Flurb stop?
 
 Where does Flurb stop? Count from zero at the top left.
 
@@ -35,8 +34,7 @@ Board route RRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U" /></next></block></next></block></xml>
 ```
 </details>
-
-## 3 Missing instruction 
+## 3 Missing instruction
 
 Insert one move before the last arrow.
 
@@ -50,8 +48,7 @@ Board route RRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 4 Broken program 
+## 4 Broken program
 
 Replace one wrong arrow.
 
@@ -65,8 +62,7 @@ Board route RRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 5 Become the teacher 
+## 5 Become the teacher
 
 Why does this program fail?
 
@@ -82,8 +78,7 @@ Board route RRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 6 Staircase 
+## 6 Staircase
 
 Climb the stairs with arrows.
 
@@ -97,8 +92,7 @@ Board route RURURU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R"><next><block type="fw_U" /></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 7 Do more with less 
+## 7 Do more with less
 
 Use at most three blocks.
 
@@ -112,8 +106,7 @@ Board route RURURU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_repeat"><field name="A">3</field><statement name="B0"><block type="fw_R"><next><block type="fw_U" /></next></block></statement></block></xml>
 ```
 </details>
-
-## 8 How many times? 
+## 8 How many times?
 
 Fix the repeat count.
 
@@ -127,8 +120,7 @@ Board route RURURU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_repeat"><field name="A">3</field><statement name="B0"><block type="fw_R"><next><block type="fw_U" /></next></block></statement></block></xml>
 ```
 </details>
-
-## 9 Broken staircase 
+## 9 Broken staircase
 
 Repair the order inside the loop.
 
@@ -142,8 +134,7 @@ Board route RURURU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_repeat"><field name="A">3</field><statement name="B0"><block type="fw_R"><next><block type="fw_U" /></next></block></statement></block></xml>
 ```
 </details>
-
-## 10 Which program is better? 
+## 10 Which program is better?
 
 Compare this loop with six separate arrows. Which uses fewer blocks and how many moves does it make?
 
@@ -159,8 +150,7 @@ Board route RURURU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_repeat"><field name="A">3</field><statement name="B0"><block type="fw_R"><next><block type="fw_U" /></next></block></statement></block></xml>
 ```
 </details>
-
-## 11 Left or right? 
+## 11 Left or right?
 
 With a red card, which side wins?
 
@@ -178,8 +168,7 @@ Board route UURR for black
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_U"><next><block type="fw_U"><next><block type="fw_branch"><field name="A">red</field><statement name="B0"><block type="fw_L"><next><block type="fw_L" /></next></block></statement><statement name="B1"><block type="fw_R"><next><block type="fw_R" /></next></block></statement></block></next></block></next></block></xml>
 ```
 </details>
-
-## 12 Fix the fork 
+## 12 Fix the fork
 
 Repair both card paths.
 
@@ -195,8 +184,7 @@ Board route UURR for black
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_U"><next><block type="fw_U"><next><block type="fw_branch"><field name="A">red</field><statement name="B0"><block type="fw_L"><next><block type="fw_L" /></next></block></statement><statement name="B1"><block type="fw_R"><next><block type="fw_R" /></next></block></statement></block></next></block></next></block></xml>
 ```
 </details>
-
-## 13 Prepare for anything 
+## 13 Prepare for anything
 
 Solve both colors with one program.
 
@@ -212,8 +200,7 @@ Board route UURR for black
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_U"><next><block type="fw_U"><next><block type="fw_branch"><field name="A">red</field><statement name="B0"><block type="fw_L"><next><block type="fw_L" /></next></block></statement><statement name="B1"><block type="fw_R"><next><block type="fw_R" /></next></block></statement></block></next></block></next></block></xml>
 ```
 </details>
-
-## 14 Secret rule 
+## 14 Secret rule
 
 Predict the turns for 3, 5 and 8 in order.
 
@@ -231,8 +218,7 @@ Board route UURR for 6, 7, 8, 9, 10
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_U"><next><block type="fw_U"><next><block type="fw_branch"><field name="A">small</field><statement name="B0"><block type="fw_L"><next><block type="fw_L" /></next></block></statement><statement name="B1"><block type="fw_R"><next><block type="fw_R" /></next></block></statement></block></next></block></next></block></xml>
 ```
 </details>
-
-## 15 Three-way fork 
+## 15 Three-way fork
 
 Cards 1–3 go left, 4–6 straight, 7–10 right. Pass all ten.
 
@@ -250,8 +236,7 @@ Board route UURR for 7, 8, 9, 10
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_U"><next><block type="fw_U"><next><block type="fw_branch"><field name="A">low</field><statement name="B0"><block type="fw_L"><next><block type="fw_L" /></next></block></statement><statement name="B1"><block type="fw_branch"><field name="A">mid</field><statement name="B0"><block type="fw_U"><next><block type="fw_U" /></next></block></statement><statement name="B1"><block type="fw_R"><next><block type="fw_R" /></next></block></statement></block></statement></block></next></block></next></block></xml>
 ```
 </details>
-
-## 16 Mystery number 
+## 16 Mystery number
 
 What is c, and will Flurb succeed?
 
@@ -267,8 +252,7 @@ Board route RRRRRUU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_a"><field name="A">2</field><next><block type="fw_b"><field name="A">3</field><next><block type="fw_sum"><next><block type="fw_repeat"><field name="A">c</field><statement name="B0"><block type="fw_R" /></statement><next><block type="fw_U"><next><block type="fw_U" /></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 17 Change the number 
+## 17 Change the number
 
 Change b to reach the turn.
 
@@ -282,8 +266,7 @@ Board route RRRRRUU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_a"><field name="A">2</field><next><block type="fw_b"><field name="A">3</field><next><block type="fw_sum"><next><block type="fw_repeat"><field name="A">c</field><statement name="B0"><block type="fw_R" /></statement><next><block type="fw_U"><next><block type="fw_U" /></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 18 Broken calculator 
+## 18 Broken calculator
 
 Replace the calculation. Keep a and b.
 
@@ -297,8 +280,7 @@ Board route RRRRRUU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_a"><field name="A">2</field><next><block type="fw_b"><field name="A">3</field><next><block type="fw_sum"><next><block type="fw_repeat"><field name="A">c</field><statement name="B0"><block type="fw_R" /></statement><next><block type="fw_U"><next><block type="fw_U" /></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 19 Growing staircase 
+## 19 Growing staircase
 
 Make each step one space wider.
 
@@ -312,8 +294,7 @@ Board route RURRURRRU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_width"><field name="A">1</field><next><block type="fw_repeat"><field name="A">3</field><statement name="B0"><block type="fw_repeat"><field name="A">width</field><statement name="B0"><block type="fw_R" /></statement><next><block type="fw_U"><next><block type="fw_change"><field name="A">1</field></block></next></block></next></block></statement></block></next></block></xml>
 ```
 </details>
-
-## 20 Shrinking staircase 
+## 20 Shrinking staircase
 
 Start three spaces wide. Shrink each step by one.
 
@@ -327,8 +308,7 @@ Board route RRRURRURU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_width"><field name="A">3</field><next><block type="fw_repeat"><field name="A">3</field><statement name="B0"><block type="fw_repeat"><field name="A">width</field><statement name="B0"><block type="fw_R" /></statement><next><block type="fw_U"><next><block type="fw_change"><field name="A">-1</field></block></next></block></next></block></statement></block></next></block></xml>
 ```
 </details>
-
-## 21 Spot the pattern 
+## 21 Spot the pattern
 
 Which three-move pattern occurs three times?
 
@@ -344,8 +324,7 @@ Board route RURUURURRRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_U"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R"><next><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 22 Invent a block 
+## 22 Invent a block
 
 Fill in Climb so all three calls work.
 
@@ -359,8 +338,7 @@ Board route RURUURURRRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_define"><statement name="B0"><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></statement><next><block type="fw_call"><next><block type="fw_U"><next><block type="fw_U"><next><block type="fw_call"><next><block type="fw_R"><next><block type="fw_call" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 23 Fix it once 
+## 23 Fix it once
 
 Fix all three calls with one edit.
 
@@ -374,8 +352,7 @@ Board route RURUURURRRUR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_define"><statement name="B0"><block type="fw_R"><next><block type="fw_U"><next><block type="fw_R" /></next></block></next></block></statement><next><block type="fw_call"><next><block type="fw_U"><next><block type="fw_U"><next><block type="fw_call"><next><block type="fw_R"><next><block type="fw_call" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 24 One block, many sizes 
+## 24 One block, many sizes
 
 Find the middle distance.
 
@@ -389,8 +366,7 @@ Board route RURRRURRU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_define"><statement name="B0"><block type="fw_repeat"><field name="A">distance</field><statement name="B0"><block type="fw_R" /></statement><next><block type="fw_U" /></next></block></statement><next><block type="fw_step"><field name="A">1</field><next><block type="fw_step"><field name="A">3</field><next><block type="fw_step"><field name="A">2</field></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 25 Build a toolkit 
+## 25 Build a toolkit
 
 Define Climb and call it twice.
 
@@ -404,8 +380,7 @@ Board route LULUULULLU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_define"><statement name="B0"><block type="fw_L"><next><block type="fw_U"><next><block type="fw_L" /></next></block></next></block></statement><next><block type="fw_call"><next><block type="fw_U"><next><block type="fw_U"><next><block type="fw_call"><next><block type="fw_L"><next><block type="fw_U" /></next></block></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 26 Shopping list 
+## 26 Shopping list
 
 Collect apple, banana, then strawberry.
 
@@ -419,8 +394,7 @@ Board route RRUULU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_R"><next><block type="fw_R"><next><block type="fw_U"><next><block type="fw_U"><next><block type="fw_L"><next><block type="fw_U" /></next></block></next></block></next></block></next></block></next></block></xml>
 ```
 </details>
-
-## 27 Backpack 
+## 27 Backpack
 
 Backpack = apple, banana, strawberry, orange. Positions start at 1. Which way?
 
@@ -436,8 +410,7 @@ Board route R for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_branch"><field name="A">fruit</field><statement name="B0"><block type="fw_R" /></statement><statement name="B1"><block type="fw_L" /></statement></block></xml>
 ```
 </details>
-
-## 28 Instruction backpack 
+## 28 Instruction backpack
 
 Insert the missing letter. Use R, L, U, D in the direction list.
 
@@ -451,8 +424,7 @@ Board route LLURUU for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_list"><field name="A">LLURUU</field><next><block type="fw_follow" /></next></block></xml>
 ```
 </details>
-
-## 29 Corrupted map 
+## 29 Corrupted map
 
 Repair one wrong letter. Use R, L, U, D in the direction list.
 
@@ -466,8 +438,7 @@ Board route DDLDRR for map 1
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_list"><field name="A">DDLDRR</field><next><block type="fw_follow" /></next></block></xml>
 ```
 </details>
-
-## 30 Journey home 
+## 30 Journey home
 
 Collect the numbered fruit, then use the recorded trail to retrace every step home on both maps. The outward list changes automatically.
 
@@ -483,4 +454,3 @@ Board route RUURUL for map 2
 <xml xmlns="https://developers.google.com/blockly/xml"><block type="fw_follow"><next><block type="fw_reverse"><next><block type="fw_opposite" /></next></block></next></block></xml>
 ```
 </details>
-

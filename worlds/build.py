@@ -99,8 +99,9 @@ open('levels.js','w').write('const levels = '+json.dumps([{k:v for k,v in l.item
 with open('TeacherGuide.md','w') as out:
  print('# Flurb teacher guide\n\nAsk students to predict, trace, then explain one change. R, L, U and D each move one square. Coordinates start at the upper left. For level 2 the prediction stops one move before the full board route. For level 30 reverse the outward route and invert each move.\n',file=out)
  for l in levels:
-  print('##',l['id'],l['title'],'\n\n'+l['prompt']+'\n\nHint — '+l['hint'],file=out)
+  print(f"## {l['id']} {l['title']}\n\n"+l['prompt']+'\n\nHint — '+l['hint'],file=out)
   if l['choices']:print('\nAnswer — '+l['choices'][0],file=out)
   for r in dict.fromkeys(c['route'] for c in l['cases']):
    print('\nBoard route',r,'for',', '.join(str(c['input'] or 'map '+str(i+1)) for i,c in enumerate(l['cases']) if c['route']==r),file=out)
-  print('\n<details><summary>Blockly solution XML</summary>\n\n```xml\n'+l['solution']+'\n```\n</details>\n',file=out)
+  print('\n<details><summary>Blockly solution XML</summary>\n\n```xml\n'+l['solution']+'\n```\n</details>',file=out)
+ if l is not levels[-1]:print(file=out)
